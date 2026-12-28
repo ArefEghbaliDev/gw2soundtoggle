@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GW2SoundToggle.Core", "GW2SoundToggle.Core\GW2SoundToggle.Core.csproj", "{F729BEE8-41AC-4287-92E1-64E5EB6B4269}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GW2SoundToggle", "GW2SoundToggle\GW2SoundToggle.csproj", "{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GW2SoundToggle.Tests", "GW2SoundToggle.Tests\GW2SoundToggle.Tests.csproj", "{9C68DA09-B39E-463B-BF27-2925E3318157}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|x64.Build.0 = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Debug|x86.Build.0 = Debug|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|x64.ActiveCfg = Release|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|x64.Build.0 = Release|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|x86.ActiveCfg = Release|Any CPU
+		{F729BEE8-41AC-4287-92E1-64E5EB6B4269}.Release|x86.Build.0 = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|x64.Build.0 = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Debug|x86.Build.0 = Debug|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|x64.ActiveCfg = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|x64.Build.0 = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|x86.ActiveCfg = Release|Any CPU
+		{52D0C2A3-1654-48D5-A6C6-9B106A5F39E0}.Release|x86.Build.0 = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|x64.Build.0 = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Debug|x86.Build.0 = Debug|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|x64.ActiveCfg = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|x64.Build.0 = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|x86.ActiveCfg = Release|Any CPU
+		{9C68DA09-B39E-463B-BF27-2925E3318157}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

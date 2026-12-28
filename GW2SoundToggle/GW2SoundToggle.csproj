@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GW2SoundToggle</RootNamespace>
+    <AssemblyName>GW2SoundToggle</AssemblyName>
+    <Platforms>AnyCPU</Platforms>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <!-- Blish HUD 1.3.2 is the verified SDK version this module is built against. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Blish HUD SDK (compile-time only; not bundled with the module). -->
+    <PackageReference Include="BlishHUD" Version="1.3.2" ExcludeAssets="runtime;contentFiles;analyzers" />
+    <!-- Required because BlishHUD assets are compile-time only and MEF types are not in net472 by default. -->
+    <PackageReference Include="System.ComponentModel.Composition" Version="6.0.0" />
+    <!-- Supplies net472 reference assemblies when the machine has no .NET Framework developer pack. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../GW2SoundToggle.Core/GW2SoundToggle.Core.csproj" />
+  </ItemGroup>
+
+</Project>

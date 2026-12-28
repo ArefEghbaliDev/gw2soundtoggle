@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GW2SoundToggle.Tests</RootNamespace>
+    <AssemblyName>GW2SoundToggle.Tests</AssemblyName>
+    <IsTestProject>true</IsTestProject>
+
+    <!-- These tests use a fake IAudioSessionSource; no COM, no Windows, no GW2 required. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../GW2SoundToggle.Core/GW2SoundToggle.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="coverlet.collector" Version="6.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
