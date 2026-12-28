@@ -34,7 +34,6 @@ public class GW2SoundToggleModule : Module
     private ModuleSettings? _settings;
     private IAudioSessionController? _audio;
     private INotifier? _notifier;
-    private KeyBinding? _keybinding;
 
     [ImportingConstructor]
     public GW2SoundToggleModule([Import("ModuleParameters")] ModuleParameters moduleParameters)

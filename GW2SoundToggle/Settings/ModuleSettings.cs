@@ -30,7 +30,7 @@ public class ModuleSettings
 
         Hotkey = settings.DefineSetting(
             "hotkey",
-            new KeyBinding(Keys.S),
+            new KeyBinding(ModifierKeys.Ctrl, Keys.S),
             () => "Sound toggle hotkey",
             () => "Keyboard shortcut to toggle Guild Wars 2 audio (default Ctrl+S). Double-click the hotkey box to assign a key.");
 
