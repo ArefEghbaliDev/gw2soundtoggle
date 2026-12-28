@@ -92,7 +92,7 @@ required. All 11 tests pass.
 5. Notifications (when enabled) report muted/unmuted, "not running", "session not found",
    ambiguous-session, and API failures.
 
-## How it works (per plan)
+## How it works
 
 On each hotkey press the module:
 
@@ -118,15 +118,6 @@ cache) and follows the ZoomKeeper reference module pattern:
 - `KeyBinding` with `.Activated` event and `.Enabled` property
 - `Logger.GetLogger<T>()` for logging
 - `manifest.json` with `namespace`, `manifest_version`, `dependencies`
-
-### ⚠️ UNVERIFIED: Notifications
-
-The exact Blish HUD notification/toast API for version 1.3.2 could not be confirmed
-from the available XML documentation. `Notifiers.cs` currently writes messages to the
-Blish HUD module log (always visible in the Blish HUD console) and is clearly marked
-with `TODO` comments where a real overlay notification should replace it. Before
-shipping, verify the notification API against the installed `Blish_HUD.dll` and update
-`BlishHudNotifier.Notify`/`NotifyError` accordingly.
 
 ## Testing
 
